@@ -1,0 +1,12 @@
+node_modules/
+dist/
+output/
+.env*
+*.local
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+.playwright-cli/
