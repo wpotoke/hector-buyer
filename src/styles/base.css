@@ -1,0 +1,127 @@
+:root {
+  font: 15px/1.5 "Inter Variable", Arial, sans-serif;
+  color: #141d31;
+  background: #f5f7fb;
+  --ink: #141d31;
+  --text: #46536b;
+  --muted: #647087;
+  --line: #e4e8f0;
+  --blue: #2656ed;
+  --hover: #1544d7;
+  --pale: #edf3ff;
+  --head: "Manrope Variable", "Inter Variable", Arial, sans-serif;
+  --radius: 20px;
+  --pad: 28px;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "cv11" 1;
+  letter-spacing: -.014em;
+  color-scheme: light;
+}
+* { box-sizing: border-box }
+body,h1,h2,h3,p,dl,dd,ol,ul { margin: 0 }
+body:has(dialog[open]) { overflow: hidden }
+html { scrollbar-gutter: stable }
+#root { display: flex; flex-direction: column; min-height: 100dvh }
+main { flex: 1 }
+img,svg { display: block; flex-shrink: 0 }
+button,input,a { -webkit-tap-highlight-color: transparent; color: inherit; font: inherit; letter-spacing: inherit }
+a { text-decoration: none }
+button {
+  background: none;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+button:disabled { opacity: .58; cursor: default }
+a,button { transition: color .16s, background-color .16s, box-shadow .16s, border-color .16s, transform .16s }
+:focus-visible { outline: 3px solid #6187ff; outline-offset: 3px }
+main:focus,section[tabindex="-1"]:focus { outline: none }
+[hidden],.small,.printed { display: none !important }
+.sr,.skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(100%);
+  white-space: nowrap;
+}
+.skip:focus { position: fixed; top: 10px; left: 10px; z-index: 20; background: white; padding: 10px }
+h1,h2,h3,.brand,.total { font-family: var(--head); font-weight: 780; letter-spacing: -.035em; line-height: 1.24 }
+h1 { font-size: clamp(29px, 2.45vw, 36px) }
+h2 { font-size: 23px }
+h3 { font-size: 19px }
+.wrap { width: min(1240px, 100% - clamp(56px, 10vw, 180px)); margin-inline: auto }
+.top { background: white; border-bottom: 1px solid var(--line) }
+.top .wrap,.brand,.company,.help-button,.avatar,nav,nav a,.button,.inline,.title-row,.title,.tools,.back,
+.copy,.square,.payer-line,.request,.document,.file-icon,.badge { display: flex; align-items: center }
+.top .wrap { height: 76px }
+.brand { gap: 10px; font-size: 28px; font-weight: 850; letter-spacing: -.052em; color: #10182b }
+.brand img { width: 31px; height: auto }
+nav { height: 100%; margin-left: clamp(50px, 5vw, 84px); gap: 35px }
+nav a {
+  position: relative; height: 100%; gap: 9px;
+  font-size: 15px; font-weight: 550; color: var(--text)
+}
+nav svg { width: 19px; height: 19px }
+nav a[aria-current] { color: var(--blue); font-weight: 650 }
+nav a[aria-current]::after {
+  content: ""; height: 3px; border-radius: 4px 4px 0 0;
+  background: var(--blue); position: absolute; inset: auto -2px -1px;
+}
+.square,.back,.copy { justify-content: center; width: 40px; height: 40px; border-radius: 10px; color: var(--text); flex: none }
+.help-button { margin-left: auto }
+.company { gap: 11px; position: relative; margin-left: 42px; font-size: 14px; font-weight: 600 }
+.company::before { content: ""; position: absolute; height: 26px; width: 1px; background: var(--line); left: -25px }
+.avatar { justify-content: center; border-radius: 50%; width: 37px; height: 37px; background: #e6edff; color: var(--blue); font-weight: 670; font-size: 14px }
+.avatar::before { content: attr(data-initials) }
+.company svg { color: var(--muted) }
+.title-row { gap: 14px; margin: 33px 0 26px }
+.title { gap: 12px }
+.title h1 { white-space: nowrap }
+.back { color: var(--text); width: 30px; margin-right: 2px }
+.copy { position: relative; width: 30px; height: 32px; color: var(--muted); margin-left: -6px }
+.copy svg { width: 17px; height: 17px }
+.copy span:not(:empty) {
+  position: absolute; width: max-content; right: 0; z-index: 3;
+  bottom: 100%; padding: 6px 10px; background: var(--ink); color: white; border-radius: 8px; font-size: 13px;
+}
+.badge,.payment,.pending {
+  display: inline-flex; align-items: center; width: fit-content; flex: none; gap: 7px;
+  font-size: 13px; font-weight: 550; white-space: nowrap; border-radius: 99px; padding: 5px 11px;
+}
+.badge { color: #1d50d7; background: #e5edff }
+.badge::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: currentColor }
+.badge.approved { color: #117150; background: #dbf6ed }
+.badge.review,.pending { color: #985009; background: #fff3dc }
+.tools { gap: 10px; margin-left: auto }
+.button {
+  gap: 9px; justify-content: center; border-radius: 11px; font-size: 14px; font-weight: 580;
+  padding: 0 16px; height: 42px; white-space: nowrap; cursor: pointer;
+}
+.button.square { width: 43px; padding: 0 }
+.button:active:not(:disabled) { transform: scale(.98) }
+.plain { background: #fff; color: #303d55; border: 1px solid #dfe4ed; box-shadow: 0 2px 3px #16244504 }
+.primary { color: white; background: var(--blue); box-shadow: inset 0 0 0 1px #133def20, 0 2px 4px #2546b61f }
+.inline,.text-link { color: var(--blue); font-weight: 580 }
+.inline { gap: 6px; font-size: 14px; width: fit-content }
+.inline svg { width: 17px; height: 17px }
+.text-link { display: inline; text-align: left; font-weight: 540 }
+.panel { background: white; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 3px 6px #24376203 }
+.payer-line,.request,.document { width: 100%; gap: 16px; padding: 24px var(--pad) }
+.payer-line { margin-top: 20px; font-size: 14px; color: var(--muted) }
+.payer-line strong { font-weight: 600; color: var(--ink) }
+.payer-line .inline,.document .actions,.request strong { margin-left: auto }
+.document .actions { min-width: 290px }
+.request p,.document p { margin-top: 7px; color: var(--muted); font-size: 14px }
+.request .badge { margin-left: 15px }
+.request strong { font-size: 20px; letter-spacing: -.035em }
+.file-icon { width: 58px; height: 58px; justify-content: center; border-radius: 15px; background: var(--pale); color: var(--blue) }
+footer { display: flex; justify-content: space-between; gap: 10px; padding: 28px 0 36px; font-size: 13px; color: var(--muted) }
+@media (hover: hover) {
+  .square:not(.plain):hover,.copy:hover,.back:hover { background: #e8edfa; color: var(--blue) }
+  .company:hover,nav a:hover,.text-link:hover,.inline:hover { color: var(--hover) }
+  .plain:not(:disabled):hover,.options button:hover,.request:hover,.payer-line:hover { background: #f7faff; color: var(--blue); border-color: #bdcdf7 }
+  .primary:hover { background: var(--hover); box-shadow: 0 4px 12px #1649de25 }
+  .text-link:hover { text-decoration: underline; text-underline-offset: 3px }
+}

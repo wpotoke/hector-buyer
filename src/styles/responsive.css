@@ -1,0 +1,255 @@
+@media (max-width: 1239px) {
+  :root { --pad: 23px }
+  .wrap { width: calc(100% - 68px) }
+  .overview { grid-template-columns: minmax(0, 1fr) max(355px, 35%); gap: 16px }
+  .timeline { width: 70% }
+  .timeline li { font-size: 12px }
+  .art { width: 34% }
+  .timeline li:first-child { margin-left: -2% }
+  .item-table thead th:nth-child(5) { width: 18% }
+  .item-table thead th:last-child { width: 36px }
+  .item-link,.quantity,.price { font-size: 14px }
+  .product { gap: 13px }
+  .line-total { font-size: 15px }
+  .thumbnail { width: 58px; height: 58px }
+  .shipping { font-size: 13px; gap: 6px }
+  .item-table th:first-child { padding-right: 14px }
+}
+@media (max-width: 1060px) {
+  :root { --pad: 20px; --radius: 17px }
+  .wrap { width: calc(100% - 48px) }
+  .top .wrap { height: 69px }
+  nav { gap: 22px; margin-left: 38px }
+  .company { margin-left: 34px }
+  .company::before { left: -21px }
+  .overview { grid-template-columns: minmax(0, 1fr) 340px; margin-bottom: 18px }
+  .progress { padding-block: 24px }
+  .explanation { width: 72% }
+  .explanation p { font-size: 14px }
+  .art { width: 32%; height: 70%; top: -1% }
+  .art img { max-width: 150px; width: 94% }
+  .timeline { width: 100% }
+  .billing { padding: 21px var(--pad); min-height: 216px }
+  .bill-label,.billing p { font-size: 13px }
+  .toolbar { gap: 17px; padding-block: 19px }
+  .toolbar h2 { font-size: 20px }
+  .filters button { padding: 0 11px }
+  .item-table thead th:nth-child(2) { width: 10% }
+  .item-table thead th:nth-child(3) { width: 12% }
+  .item-table thead th:nth-child(5) { width: 19% }
+  .item-table thead th { font-size: 12px }
+  .requested,.shipping small { font-size: 12px }
+}
+@media (max-width: 925px) {
+  .company-name { display: none }
+  .company { gap: 5px }
+  .title-row { margin: 24px 0 20px }
+  .title { gap: 8px }
+  .title h1 { font-size: 27px }
+  .title .copy { margin-left: -4px }
+  .overview { grid-template-columns: minmax(0, 1fr) 307px; gap: 12px }
+  .art { max-width: 102px; top: -8%; right: 3% }
+  .explanation { width: calc(100% - 98px) }
+  .timeline { width: 100% }
+  .timeline li { font-size: 11px }
+  .billing .payment { font-size: 11px; padding: 5px 7px; gap: 4px }
+  .bill-label { font-size: 12px; gap: 4px }
+  .download { padding: 0 10px; gap: 7px }
+  .toolbar { flex-wrap: wrap; gap: 12px 16px }
+  .toolbar h2 { flex-grow: 1 }
+  .search { order: 1; width: 40% }
+  .filters { order: 2; flex: none }
+  .item-table thead th:nth-child(2) { width: 11% }
+  .item-table thead th:nth-child(3) { width: 13% }
+  .item-table thead th:nth-child(5) { width: 20% }
+  .item-table thead th:last-child { width: 27px }
+  .item-table thead button { gap: 3px }
+  .item-table thead th:first-child span,.item-table .shipping svg { display: none }
+  .product { gap: 9px }
+  .thumbnail { width: 50px; height: 50px; padding: 3px }
+  .item-link,.quantity,.price,.item-table .muted,.item-table .pending { font-size: 13px }
+  .line-total { font-size: 14px }
+  .item-table .pending { font-size: 11px; padding-inline: 5px; gap: 4px }
+  .request .badge { margin-left: 0 }
+}
+@media (max-width: 805px) {
+  .wrap { width: calc(100% - 36px) }
+  .overview { grid-template-columns: 1fr; gap: 14px }
+  .progress { min-height: 200px; gap: 23px }
+  .explanation { width: 66% }
+  .art { height: 100%; max-width: 30%; top: 0; right: 1% }
+  .art img { width: 100%; max-width: 184px }
+  .timeline { width: 69% }
+  .timeline li { font-size: 12px }
+  .billing { min-height: 0; padding-block: 19px; display: grid; grid-template-columns: 1fr auto; gap: 3px 25px; align-items: center }
+  .bill-label { font-size: 13px; gap: 14px; justify-content: flex-start }
+  .billing p { margin: 0 }
+  .total { margin: 0; font-size: 33px }
+  .billing .actions { grid-column: 2; grid-row: 1/4; width: 260px; margin: 0 }
+  .unissued { grid-column: 1/-1; gap: 6px }
+  .unissued svg { display: none }
+  .demo .wide,.print { display: none }
+  .demo .small { display: block !important }
+  .demo .button { padding-inline: 12px; gap: 7px }
+  .document,.request { flex-wrap: wrap; gap: 12px }
+  .document .actions { width: 100%; min-width: 0; max-width: 350px; margin-left: 0 }
+  .request .badge { margin-left: auto }
+  .request h2,.document h2 { font-size: 19px }
+  .request-arrow { display: none }
+  .request strong { margin-left: 10px }
+  .file-icon { width: 42px; height: 42px; border-radius: 12px }
+  .file-icon svg { width: 22px }
+  footer { font-size: 12px }
+}
+@media (max-width: 760px) {
+  .item-table,.item-table tbody { display: block }
+  .item-table thead { display: none }
+  .item-table tr {
+    position: relative; display: grid; padding: 18px var(--pad); border-top: 1px solid var(--line);
+    grid-template-columns: auto 1fr auto; align-items: baseline; gap: 0 5px;
+  }
+  .item-table th:first-child,.item-table td { display: block; padding: 0; border: 0 }
+  .item-table th:first-child { grid-column: 1/-1; margin-bottom: 12px }
+  .product { gap: 12px; align-items: start; padding-right: 18px }
+  .item-link { font-size: 15px }
+  .thumbnail { width: 55px; height: 55px; padding: 4px; border-radius: 10px }
+  .requested { font-size: 13px }
+  .item-table td.go { position: absolute; top: 24px; right: 12px }
+  .price,.quantity { color: var(--text); font-size: 14px }
+  .item-table .line-total { font-size: 16px; font-weight: 690 }
+  .item-table .price .small { display: inline !important }
+  .item-table td.eta { grid-column: 1/-1; margin-top: 6px; color: var(--muted); font-size: 13px }
+  .eta .shipping { align-items: center; gap: 7px; color: var(--muted); font-weight: 440 }
+  .item-table .shipping svg { display: block; width: 16px; margin-top: 0 }
+  .shipping small { display: inline; font-size: inherit }
+  .waiting .eta .small { display: inline !important }
+  .waiting .eta .muted { text-transform: lowercase }
+  .waiting .price::before { content: "· " }
+  .filters { width: 100% }
+  .filters button { flex: 1; padding-inline: 7px; height: 36px }
+  .table-foot { font-size: 13px }
+  .table-foot strong { font-size: 17px; margin-left: 4px }
+  .payer-line { font-size: 13px; gap: 9px }
+  .payer-line>span:first-of-type { display: none }
+  footer { flex-direction: column; gap: 4px; text-align: center }
+}
+@media (max-width: 640px) {
+  :root { --pad: 18px; --radius: 16px }
+  html { scrollbar-gutter: auto }
+  .wrap { width: calc(100% - 28px) }
+  .top .wrap { height: 62px }
+  .brand { font-size: 23px; gap: 7px }
+  .brand img { width: 25px }
+  .top nav { margin-left: auto; gap: 3px }
+  .top nav a { width: 39px; justify-content: center; font-size: 0; gap: 0; border-radius: 10px; height: 39px }
+  .top nav a[aria-current] { background: var(--pale) }
+  .top nav a::after,.company svg,.company::before { display: none }
+  nav svg { width: 20px; height: 20px }
+  .help-button { margin-left: 2px }
+  .company { margin-left: 7px }
+  .avatar { width: 34px; height: 34px; font-size: 13px }
+  .title-row { gap: 5px; margin: 20px 0 15px; position: relative; align-items: flex-start }
+  .title-row h1 { font-size: clamp(20px,5.55vw,25px); letter-spacing: -.04em }
+  .title { flex-wrap: wrap; gap: 3px 4px; align-items: center }
+  .title .copy { margin-left: 0; width: 26px; height: 34px }
+  .title .copy svg { width: 15px; height: 15px }
+  .title .back,.demo .button>svg:first-child { display: none }
+  .title .badge { margin-right: 22px; font-size: 12px; padding: 3px 9px }
+  .back { height: 30px }
+  .demo .button { font-size: 13px; height: 37px; border-radius: 10px; padding-inline: 10px; gap: 3px }
+  .options { right: 0 }
+  .overview { gap: 12px; margin-bottom: 14px }
+  .progress { gap: 19px; min-height: 0; padding-block: 20px 18px }
+  .explanation { width: 65%; text-wrap: pretty }
+  .explanation h2 { font-size: 20px; text-wrap: balance }
+  .explanation p { margin-top: 7px; font-size: 13px; line-height: 1.48 }
+  .art { width: 32%; max-width: 162px; top: 3%; height: 65%; right: 2% }
+  .art img { max-width: 100% }
+  .timeline { width: 100%; padding-top: 2px }
+  .timeline li { font-size: 11px; line-height: 1.3; letter-spacing: -.02em }
+  .timeline li:last-child { margin-right: -1% }
+  .timeline li:not(:last-child)::after { top: 10px; left: calc(50% + 15px); width: calc(104% - 30px) }
+  .timeline .marker { width: 21px; height: 21px; margin-bottom: 8px }
+  .timeline .now .marker::after { width: 9px; height: 9px }
+  .timeline li:not(.now):not(.done) .marker::before { width: 11px; height: 11px }
+  .billing { display: flex; padding-block: 16px 18px; gap: 4px; align-items: flex-start }
+  .bill-label { justify-content: space-between; width: 100%; gap: 4px }
+  .billing .payment { font-size: 12px; padding: 4px 8px }
+  .total { font-size: 32px; letter-spacing: -.045em }
+  .billing .actions { width: 100%; margin-top: 12px }
+  .button.download,.actions .button { height: 46px; font-size: 14px }
+  .toolbar { padding: 16px var(--pad) 14px; gap: 12px 9px }
+  .toolbar h2 { font-size: 19px }
+  .search { height: 37px; font-size: 13px; width: 44%; padding-inline: 10px; gap: 6px }
+  .search input { font-size: 16px }
+  .search input::placeholder { font-size: 13px }
+  .search svg { width: 16px }
+  .filters { border-radius: 10px; padding: 3px }
+  .filters button { font-size: 12px; padding-inline: 6px; gap: 5px; height: 34px; border-radius: 7px }
+  .filters span { font-size: 11px }
+  .item-link { font-size: 14px }
+  .item-table td.go { right: 10px }
+  .table-foot { flex-wrap: wrap; padding-block: 16px }
+  .table-foot>span:last-child { display: flex; justify-content: space-between; width: 100%; align-items: center }
+  .payer-line { display: grid; grid-template-columns: auto 1fr; text-align: left; gap: 3px 10px; padding-block: 15px }
+  .payer-line svg { grid-row: span 2 }
+  .payer-line .inline { margin-left: 0; font-size: 13px; gap: 3px }
+  .payer-line .inline svg { width: 14px }
+  .request,.document { padding-block: 18px; gap: 14px 9px }
+  .request>div:nth-child(2),.document>div:nth-child(2) { width: calc(100% - 52px) }
+  .request .badge { margin: 0 }
+  .request strong { margin-left: auto; font-size: 16px }
+  .request p,.document p { font-size: 12px; margin-top: 3px }
+  .file-icon { width: 40px; height: 40px }
+  footer { font-size: 11px; padding-block: 21px 26px }
+  .dialog-head,.dialog-foot { padding: 12px 16px }
+  .dialog-head h2 { font-size: 18px }
+  .dialog-content { padding: 17px }
+  .dialog-content h3 { font-size: 17px }
+  .dialog-content p { font-size: 14px }
+  .payer { font-size: 15px }
+  dl { font-size: 13px }
+  .paper { padding: 6px }
+  .wide-dialog .download span { display: none }
+  .wide-dialog .download { max-width: 170px }
+  .dialog-foot .inline { font-size: 13px }
+}
+@media (max-width: 480px) {
+  .title { max-width: 248px }
+  .title .badge { margin-right: 75px }
+  .search { width: 40px; justify-content: center; background: #f5f7fb; border-color: transparent; position: relative }
+  .search svg { width: 18px; height: 18px; pointer-events: none }
+  .search input:placeholder-shown { position: absolute; inset: 0; opacity: 0 }
+  .toolbar:has(.search:focus-within) h2,.toolbar:has(.search input:not(:placeholder-shown)) h2 { display: none }
+  .search:focus-within,.search:has(input:not(:placeholder-shown)) { width: 100%; background: white; border-color: var(--line) }
+  .search:focus-within input:placeholder-shown { position: static; opacity: 1 }
+  .timeline li { font-size: 10.5px; overflow-wrap: normal }
+  .timeline li:last-child { margin-right: 0 }
+  .timeline li:nth-child(2) span:last-child,.timeline li:first-child span:last-child { max-width: 66px; margin-inline: auto; display: block }
+}
+@media (max-width: 385px) {
+  :root { --pad: 14px }
+  .wrap { width: calc(100% - 22px) }
+  .timeline li { font-size: 10.5px }
+  .timeline li:last-child { margin-right: 1% }
+  .explanation h2 { font-size: 19px }
+  .filters button { padding-inline: 4px; gap: 4px }
+  .item-link { font-size: 13.5px }
+  .requested,.eta .shipping { font-size: 12px }
+  .thumbnail { width: 47px; height: 47px }
+  .product { gap: 10px }
+  .request h2,.document h2 { font-size: 16px }
+}
+@media (max-width: 350px) {
+  .title h1 { font-size: 19px }
+  .title .copy { display: none }
+  .filters button,.billing .payment { font-size: 11px }
+  .timeline li { font-size: 9px }
+  .bill-label { font-size: 12px }
+  .explanation { width: 66% }
+  .art { width: 29% }
+  .dialog-foot .inline svg { display: none }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { transition: none !important; animation: none !important; scroll-behavior: auto !important }
+}

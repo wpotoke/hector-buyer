@@ -1,0 +1,71 @@
+.positions { scroll-margin-top: 16px }
+.toolbar,.filters,.search,.product,.item-table thead button,.shipping,.table-foot,.empty { display: flex; align-items: center }
+.toolbar { padding: 23px var(--pad); gap: 25px }
+.toolbar h2 { font-size: 22px; white-space: nowrap }
+.filters { border-radius: 11px; background: #f2f4f8; padding: 4px; gap: 2px; min-width: 0 }
+.filters button {
+  display: flex; align-items: center; justify-content: center; white-space: nowrap;
+  height: 33px; gap: 7px; padding: 0 14px; font-size: 13px; font-weight: 550; color: var(--text);
+  border-radius: 8px;
+}
+.filters button[aria-pressed=true] {
+  background: white; color: var(--blue); box-shadow: 0 1px 5px #1f36721a, 0 0 0 1px #182f4b05;
+}
+.filters span { font-size: 12px; font-weight: 600 }
+.search {
+  width: min(26%, 269px); height: 42px; margin-left: auto; padding: 0 12px;
+  border-radius: 11px; border: 1px solid #dfe4ed; gap: 9px; color: var(--muted);
+  transition: box-shadow .2s, border-color .2s; cursor: text;
+}
+.search:focus-within { box-shadow: 0 0 0 3px #2758f61a; border-color: var(--blue); color: var(--blue) }
+.search input { font-size: 14px; border: 0; padding: 0; width: 100%; outline: none; background: transparent; color: var(--ink); min-width: 0 }
+.search input::-webkit-search-cancel-button { display: none }
+.search input::placeholder { color: #748099; opacity: 1 }
+.search button { padding: 5px; margin-right: -6px }
+.item-table { width: 100%; border-collapse: collapse; text-align: left; table-layout: fixed; font-variant-numeric: tabular-nums }
+.item-table thead { background-color: #f7f9fc }
+.item-table th,.item-table td { text-align: left; padding: 17px 10px 17px 0; border-top: 1px solid #e8ebf2 }
+.item-table thead th { padding-block: 0; font-size: 13px; color: #5a6780; font-weight: 550; height: 45px }
+.item-table th:first-child { padding-left: var(--pad); padding-right: 22px }
+.item-table thead th:first-child span { color: var(--muted); font-weight: 450 }
+.item-table thead th:nth-child(2) { width: 9.5% }
+.item-table thead th:nth-child(3) { width: 11% }
+.item-table thead th:nth-child(4) { width: 12% }
+.item-table thead th:nth-child(5) { width: 17% }
+.item-table thead th:last-child { width: 47px }
+.item-table thead button { gap: 5px; height: 40px }
+.item-table thead svg { color: #8d99ae; stroke-width: 1.65 }
+.item-table [aria-sort]:not([aria-sort=none]) button,.item-table [aria-sort]:not([aria-sort=none]) svg { color: var(--blue) }
+.item-table tbody tr { cursor: pointer; transition: background-color .18s }
+.item-table tbody th { font-weight: 400 }
+.product { gap: 16px }
+.thumbnail { width: 64px; height: 64px; padding: 6px; border-radius: 13px; background: #f6f7fa; object-fit: contain; flex-shrink: 0 }
+.item-link {
+  text-align: left; font-weight: 610; font-size: 15px; line-height: 1.44;
+  letter-spacing: -.019em; overflow-wrap: anywhere;
+}
+.requested { color: var(--muted); font-size: 13px; line-height: 1.48; margin-top: 4px; overflow-wrap: anywhere }
+.requested span::after { content: ": " }
+.quantity,.price { font-size: 15px }
+.line-total { font-weight: 670; font-size: 16px; letter-spacing: -.025em }
+.shipping { gap: 9px; font-size: 14px; line-height: 1.45; color: #263650; font-weight: 510; align-items: flex-start }
+.shipping svg { margin-top: 2px; color: var(--muted) }
+.shipping small { display: block; font-size: 13px; color: var(--muted); font-weight: 420; margin-top: 2px }
+.go { color: #8d99ae }
+.go svg { transition: transform .18s }
+.muted { color: var(--muted); font-weight: 430; font-size: 14px }
+.pending { font-size: 13px; padding: 3px 9px; margin-top: 5px }
+.table-foot {
+  border-top: 1px solid var(--line); padding: 21px var(--pad); justify-content: space-between;
+  color: var(--muted); gap: 8px; font-size: 14px;
+}
+.table-foot strong { color: var(--ink); font-size: 20px; letter-spacing: -.035em; margin-left: 14px; vertical-align: middle }
+.empty { flex-direction: column; padding: 42px 12px; gap: 8px; font-size: 14px; text-align: center }
+.empty p,.empty svg { color: var(--muted) }
+.empty h3,.empty button { margin-top: 10px }
+@media (hover: hover) {
+  .filters button:not(:disabled):hover,.search button:hover,.item-table thead button:hover { color: var(--blue) }
+  .item-table tbody tr:hover { background-color: #f8faff }
+  .item-table tbody tr:hover .item-link,.item-table tbody tr:hover .go { color: var(--blue) }
+  .item-table tbody tr:hover .go svg { transform: translateX(3px) }
+}

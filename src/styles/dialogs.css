@@ -1,0 +1,48 @@
+dialog {
+  border-radius: 21px; padding: 0; border: 0;
+  color: var(--ink); width: min(94vw, 485px); max-width: 100%;
+  max-height: 92dvh; box-shadow: 0 24px 80px #10245438;
+}
+dialog[open] { animation: rise .2s ease-out }
+dialog::backdrop { background: #10193368; backdrop-filter: blur(4px) }
+.dialog-inner { display: flex; flex-direction: column; max-height: 92dvh }
+.dialog-head,.dialog-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 24px; flex: none }
+.dialog-head { border-bottom: 1px solid var(--line) }
+.dialog-head h2 { font-size: 21px }
+.dialog-head button { margin-right: -6px }
+.dialog-foot { border-top: 1px solid var(--line); padding-block: 18px }
+.dialog-content { padding: 24px; min-height: 0; overflow-y: auto; overscroll-behavior: contain }
+.dialog-content p { line-height: 1.55; color: var(--text) }
+.dialog-content h3 { margin-bottom: 7px }
+.dialog-content h3:not(:first-child) { margin-top: 19px }
+.dialog-content .notice {
+  color: #53617b; font-size: 13px; padding: 13px 15px; background: #f4f6fb;
+  border-radius: 12px; margin-top: 16px;
+}
+.payer { display: flex; align-items: center; gap: 12px; font-size: 17px }
+.payer svg { color: var(--blue) }
+dl { margin-top: 14px; font-size: 14px }
+dl div { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 49px; padding-block: 7px }
+dl div+div { border-top: 1px solid var(--line) }
+dt { color: var(--muted) }
+dd { font-weight: 580; display: flex; gap: 12px; align-items: center; text-align: right }
+dd .copy { margin-right: -4px }
+.details .sku { font-size: 13px; margin-top: 6px; color: var(--muted) }
+.details .source-name { font-size: 14px; color: var(--muted); margin-top: 16px }
+.source-name strong { color: var(--text); font-weight: 550 }
+.details .pending { color: #985009 }
+.product-stage { position: relative; display: grid; place-items: center; background: #f5f7fb; border-radius: 15px; padding: 4px 10px 24px }
+.product-stage img { width: min(60%, 20dvh); height: auto; filter: drop-shadow(0 8px 7px #562b1f1a) }
+.product-stage small { color: var(--muted); position: absolute; bottom: 8px; font-size: 11px }
+.decision .button { width: 100%; margin-top: 12px }
+.decision .primary { margin-top: 22px }
+.wide-dialog { width: min(94vw, 785px) }
+.paper { overflow: auto; min-height: 0; background: #f1f3f8; padding: 16px; overscroll-behavior: contain }
+.paper button { position: relative; display: block; width: 100%; cursor: zoom-in; text-align: left }
+.paper img { width: 100%; border: 1px solid var(--line); margin: 0 auto }
+.paper button span {
+  position: absolute; top: 10px; right: 12px; padding: 8px; background: #ffffffeb; color: var(--muted);
+  border-radius: 9px; box-shadow: 0 1px 5px #0f172a15;
+}
+.paper button.zoomed { width: 1180px; cursor: zoom-out }
+.wide-dialog .download { max-width: 245px }

@@ -12,7 +12,7 @@ export type Sort = { key: SortKey; desc: boolean } | null
 export const labels = {
   received: { step: 'Заявка принята', badge: 'Принята', hint: 'Товары ещё не подобраны' },
   matching: { step: 'Подбор товаров', badge: 'В работе', hint: 'Идёт подбор последней позиции' },
-  review: { step: 'Согласование', badge: 'Нужно решение', hint: 'Выбор между частичным заказом и ожиданием' },
+  review: { step: 'Ваше решение', badge: 'На согласовании', hint: 'Согласовать часть или дождаться всех товаров' },
   approved: { step: 'Согласована', badge: 'Согласована', hint: 'Состав подтверждён, счёт не оплачен' },
 } satisfies Record<Stage, { step: string; badge: string; hint: string }>
 

@@ -1,0 +1,26 @@
+@page { size: A4 portrait; margin: 14mm 12mm }
+@media print {
+  html,body,#root,main { display: block; min-height: 0; width: auto; font-size: 10pt; color: black; background: white; overflow: visible }
+  .wrap { width: 100% }
+  header.top,.back,.copy,.tools,.overview .art,.positions,.overview .timeline,
+  .payer-line,.actions,.request-arrow,.inline,.skip,dialog { display: none !important }
+  .printed { display: block !important }
+  .panel { box-shadow: none; border: 0; background: none; padding: 0 }
+  .title-row { margin: 0 0 4mm }
+  .title h1 { font-size: 18pt }
+  .title .badge,.payment { padding: 0; background: none; color: #333 }
+  .overview { display: flex; gap: 5mm; margin-bottom: 5mm }
+  .billing,.progress { display: block; min-height: auto; flex: 1; padding: 0 }
+  .explanation { width: 100%; animation: none }
+  .explanation p,.billing p,.explanation p button { font-size: 10pt; margin: 1mm 0; color: black }
+  .total,.explanation h2,.printed h2 { font-size: 13pt }
+  .printed h2 { margin: 5mm 0 2mm }
+  .printed table { width: 100%; border-collapse: collapse; font-size: 9pt; line-height: 1.35; text-align: left }
+  .printed thead { display: table-header-group }
+  .printed tr { break-inside: avoid }
+  .printed th,.printed td { padding: 2mm 1mm; border-bottom: 1px solid #bdc3cf }
+  .printed th:first-child { width: 46% }
+  .printed td:not(:first-child):not(:last-child) { white-space: nowrap }
+  .printed p { font-weight: 650; text-align: right; margin-top: 3mm }
+  footer { margin-top: 5mm; padding: 0; font-size: 9pt }
+}
