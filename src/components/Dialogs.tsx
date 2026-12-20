@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { Building2, Check, ChevronLeft, ChevronRight, ExternalLink, ZoomIn, ZoomOut, X } from 'lucide-react'
 import { fileUrl, lineAmount, money, order, picture, type Item, type OrderView, type Stage } from '../order.ts'
 import { CopyButton, DownloadLink } from './Controls.tsx'
@@ -10,7 +10,7 @@ function Sheet({ title, close, children, wide = false }: {
   title: string; close: () => void; children: ReactNode; wide?: boolean
 }) {
   const box = useRef<HTMLDialogElement>(null)
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = box.current!
     el.showModal()
     return () => el.close()

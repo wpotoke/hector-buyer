@@ -48,6 +48,19 @@ async function check(width) {
   await page.getByRole('heading', { name: /Подобрано 9 из 10/ }).waitFor()
   await page.evaluate(() => document.fonts.ready)
   await noOverflow()
+  for (const w of width === 360 ? [320, 390, 600, 768, 926, 1061, 1280, width] : [width]) {
+    await page.setViewportSize({ width: w, height: 850 })
+    await noOverflow()
+    const separated = await page.evaluate(() => {
+      const area = selector => document.querySelector(selector).getBoundingClientRect()
+      const picture = area('.art img')
+      return ['.explanation', '.timeline'].every(selector => {
+        const rect = area(selector)
+        return picture.left >= rect.right || picture.bottom <= rect.top
+      })
+    })
+    assert.ok(separated, 'Иллюстрация пересекается с содержимым при ширине ' + w)
+  }
   assert.equal(await row.count(), 10)
   assert.match(await page.locator('.total').innerText(), /131\s786\s₽/)
   await page.addScriptTag({ path: require.resolve('axe-core/axe.min.js') })

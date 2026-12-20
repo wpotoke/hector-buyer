@@ -9,7 +9,7 @@
   --blue: #2656ed;
   --hover: #1544d7;
   --pale: #edf3ff;
-  --head: "Manrope Variable", "Inter Variable", Arial, sans-serif;
+  --head: "Manrope", "Inter Variable", Arial, sans-serif;
   --radius: 20px;
   --pad: 28px;
   font-synthesis: none;
@@ -95,6 +95,7 @@ nav a[aria-current]::after {
 .badge.approved { color: #117150; background: #dbf6ed }
 .badge.review,.pending { color: #985009; background: #fff3dc }
 .tools { gap: 10px; margin-left: auto }
+.mobile-payer { display: none }
 .button {
   gap: 9px; justify-content: center; border-radius: 11px; font-size: 14px; font-weight: 580;
   padding: 0 16px; height: 42px; white-space: nowrap; cursor: pointer;

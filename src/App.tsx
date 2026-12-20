@@ -78,7 +78,7 @@ function OrderPage({ view, open, change }: {
   }
 
   return <>
-    <div className="title-row">
+    <div className="title-row order-heading">
       <div className="title">
         <a href="#requests" className="back" aria-label="Все заявки"><ArrowLeft size={22}/></a>
         <h1>{title}</h1>
@@ -89,6 +89,9 @@ function OrderPage({ view, open, change }: {
         <button className="square button plain print" title="Распечатать заявку" aria-label="Распечатать заявку" onClick={() => window.print()}><Printer size={18}/></button>
         <DemoMenu stage={view.stage} change={s => { setPendingVisit(0); change(s) }}/>
       </div>
+      <button className="mobile-payer" onClick={() => open('payer')}>
+        <Building2 size={15}/> Реквизиты
+      </button>
     </div>
     <Overview view={view} showPending={showPending} review={() => open('review')} preview={() => open('preview')}/>
     <Positions key={view.stage + pendingVisit} view={view} show={open} initialFilter={pendingVisit ? 'pending' : 'all'}/>

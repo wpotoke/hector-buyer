@@ -1,7 +1,11 @@
 @page { size: A4 portrait; margin: 14mm 12mm }
 @media print {
   html,body,#root,main { display: block; min-height: 0; width: auto; font-size: 10pt; color: black; background: white; overflow: visible }
+  :root { background: white; scrollbar-gutter: auto }
   .wrap { width: 100% }
+  .order-heading,.order-heading .title { display: flex }
+  .mobile-payer { display: none }
+  .overview .progress { overflow: visible }
   header.top,.back,.copy,.tools,.overview .art,.positions,.overview .timeline,
   .payer-line,.actions,.request-arrow,.inline,.skip,dialog { display: none !important }
   .printed { display: block !important }

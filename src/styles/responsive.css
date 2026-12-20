@@ -24,10 +24,10 @@
   .company::before { left: -21px }
   .overview { grid-template-columns: minmax(0, 1fr) 340px; margin-bottom: 18px }
   .progress { padding-block: 24px }
-  .explanation { width: 72% }
+  .explanation { width: 69% }
   .explanation p { font-size: 14px }
-  .art { width: 32%; height: 70%; top: -1% }
-  .art img { max-width: 150px; width: 94% }
+  .art { width: 30%; height: 68%; top: -1%; right: 1.5% }
+  .art img { max-width: 136px; width: 94% }
   .timeline { width: 100% }
   .billing { padding: 21px var(--pad); min-height: 216px }
   .bill-label,.billing p { font-size: 13px }
@@ -74,7 +74,7 @@
 }
 @media (max-width: 805px) {
   .wrap { width: calc(100% - 36px) }
-  .overview { grid-template-columns: 1fr; gap: 14px }
+  .overview { grid-template-columns: minmax(0, 1fr); gap: 14px }
   .progress { min-height: 200px; gap: 23px }
   .explanation { width: 66% }
   .art { height: 100%; max-width: 30%; top: 0; right: 1% }
@@ -150,21 +150,30 @@
   .avatar { width: 34px; height: 34px; font-size: 13px }
   .title-row { gap: 5px; margin: 20px 0 15px; position: relative; align-items: flex-start }
   .title-row h1 { font-size: clamp(20px,5.55vw,25px); letter-spacing: -.04em }
-  .title { flex-wrap: wrap; gap: 3px 4px; align-items: center }
+  .order-heading {
+    display: grid; grid-template-columns: auto auto minmax(0,1fr) auto; gap: 3px 4px;
+    align-items: center;
+  }
+  .title { display: contents }
+  .order-heading .tools { grid-row: 1; grid-column: 4 }
+  .mobile-payer {
+    grid-row: 2; grid-column: 3/5; justify-self: end; display: flex; align-items: center;
+    font-size: 13px; font-weight: 520; color: var(--text); gap: 6px; min-height: 31px; padding: 2px 3px;
+  }
   .title .copy { margin-left: 0; width: 26px; height: 34px }
   .title .copy svg { width: 15px; height: 15px }
   .title .back,.demo .button>svg:first-child { display: none }
-  .title .badge { margin-right: 22px; font-size: 12px; padding: 3px 9px }
+  .title .badge { grid-row: 2; grid-column: 1/3; font-size: 12px; padding: 3px 9px }
   .back { height: 30px }
   .demo .button { font-size: 13px; height: 37px; border-radius: 10px; padding-inline: 10px; gap: 3px }
   .options { right: 0 }
   .overview { gap: 12px; margin-bottom: 14px }
-  .progress { gap: 19px; min-height: 0; padding-block: 20px 18px }
+  .progress { gap: 19px; min-height: 194px; padding-block: 20px 18px }
   .explanation { width: 65%; text-wrap: pretty }
   .explanation h2 { font-size: 20px; text-wrap: balance }
   .explanation p { margin-top: 7px; font-size: 13px; line-height: 1.48 }
-  .art { width: 32%; max-width: 162px; top: 3%; height: 65%; right: 2% }
-  .art img { max-width: 100% }
+  .art { display: flex; width: 32%; max-width: 162px; inset: 12px 2% 81px auto; height: auto }
+  .art img { width: 100%; height: 100%; object-fit: contain }
   .timeline { width: 100%; padding-top: 2px }
   .timeline li { font-size: 11px; line-height: 1.3; letter-spacing: -.02em }
   .timeline li:last-child { margin-right: -1% }
@@ -215,8 +224,7 @@
   .dialog-foot .inline { font-size: 13px }
 }
 @media (max-width: 480px) {
-  .title { max-width: 248px }
-  .title .badge { margin-right: 75px }
+  .order-heading { row-gap: 1px }
   .search { width: 40px; justify-content: center; background: #f5f7fb; border-color: transparent; position: relative }
   .search svg { width: 18px; height: 18px; pointer-events: none }
   .search input:placeholder-shown { position: absolute; inset: 0; opacity: 0 }
@@ -249,6 +257,31 @@
   .explanation { width: 66% }
   .art { width: 29% }
   .dialog-foot .inline svg { display: none }
+}
+@media (max-width: 305px) {
+  :root { --pad: 11px }
+  .wrap { width: calc(100% - 16px) }
+  .brand { font-size: 19px; gap: 5px }
+  .brand img { width: 20px }
+  .top nav a,.top .help-button { width: 32px }
+  .company { margin-left: 4px }
+  .avatar { height: 30px; width: 30px }
+  .order-heading { display: flex; flex-wrap: wrap; gap: 8px }
+  .title { display: flex; width: 100%; flex-wrap: wrap; gap: 7px }
+  .tools { margin-left: 0 }
+  .mobile-payer { margin-left: auto }
+  .options { left: 0; right: auto }
+  .bill-label { flex-wrap: wrap }
+  .button.download span,.go svg,.product .thumbnail,.art { display: none }
+  .explanation { width: 100% }
+  .timeline li { font-size: 10px; overflow-wrap: anywhere }
+  .timeline li:last-child { width: 31% }
+  .filters button { font-size: 10px; gap: 2px; padding-inline: 1px }
+  .filters span { font-size: 10px }
+  .item-table td { font-size: 12px }
+  .product { padding-right: 0 }
+  .dialog-foot { flex-wrap: wrap }
+  .dialog-content dd { overflow-wrap: anywhere }
 }
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { transition: none !important; animation: none !important; scroll-behavior: auto !important }
